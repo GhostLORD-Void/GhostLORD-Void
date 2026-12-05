@@ -4,13 +4,13 @@
 
   <br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=BUILDING+INTELLIGENT+SYSTEMS;AUTOMATION+WITH+INTENTION;SECURITY+AS+A+DEFAULT;OPEN+SOURCE.+REAL+UTILITY." alt="Animated tagline">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=00FF66&center=true&vCenter=true&width=720&lines=BUILDING+INTELLIGENT+SYSTEMS;AUTOMATION+WITH+INTENTION;SECURITY+AS+A+DEFAULT;OPEN+SOURCE.+REAL+UTILITY." alt="Animated tagline">
 
   <br>
 
   <a href="https://github.com/GhostLORD-Void"><img src="https://img.shields.io/badge/GITHUB-GhostLORD--Void-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20SECURITY-7C3AED?style=flat-square" alt="Focus">
-  <img src="https://img.shields.io/badge-MODE-OPEN%20SOURCE-16A34A?style=flat-square" alt="Open source">
+  <img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20SECURITY-00FF66?style=flat-square" alt="Focus">
+  <img src="https://img.shields.io/badge-MODE-OPEN%20SOURCE-00FF66?style=flat-square" alt="Open source">
 
   <h1>GhostLORD-Void</h1>
   <h3>AI Engineer · Security-minded Developer · Automation Builder</h3>
@@ -32,7 +32,7 @@
 
 Want a different visual identity? The profile includes five ready-made palettes and editable design tokens. Open the [Theme Studio guide](THEMES.md) to switch presets or customize your own colors, banner, badges, and stats styling.
 
-**Active preset:** Void Purple · **Config:** [`theme.json`](theme.json)
+**Active preset:** Matrix · **Config:** [`theme.json`](theme.json)
 
 ## 01 / SYSTEM PROFILE
 
@@ -106,12 +106,12 @@ A selected slice of the ecosystem. Each project has a different job.
 ## 05 / GITHUB SIGNAL
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GhostLORD-Void&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhostLORD-Void&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=C9D1D9" alt="Most used languages">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GhostLORD-Void&show_icons=true&hide_border=true&bg_color=050B07&title_color=A3FFBF&icon_color=00FF66&text_color=D8FFE6&rank_icon=github" alt="GitHub statistics">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhostLORD-Void&layout=compact&hide_border=true&bg_color=050B07&title_color=A3FFBF&text_color=D8FFE6" alt="Most used languages">
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=GhostLORD-Void&hide_border=true&background=0D1117&ring=A78BFA&fire=C4B5FD&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=GhostLORD-Void&hide_border=true&background=050B07&ring=00FF66&fire=A3FFBF&currStreakLabel=D8FFE6&sideLabels=D8FFE6&dates=6D9D7C" alt="GitHub contribution streak">
 </div>
 
 ## 06 / CONNECT
