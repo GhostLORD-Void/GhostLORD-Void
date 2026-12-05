@@ -57,4 +57,4 @@ For the typing headline, change its `color` parameter to the active `accent`. Fo
 4. Preview the profile on GitHub desktop and mobile widths.
 5. Commit the README and config together so they stay in sync.
 
-Current active preset: **Void Purple**.
+Current active preset: **Matrix**.
