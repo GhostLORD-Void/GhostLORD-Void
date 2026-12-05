@@ -1,0 +1,50 @@
+{
+  "activePreset": "void-purple",
+  "banner": "assets/ghostlord-void-banner-v2.svg",
+  "typography": {
+    "heading": "JetBrains Mono",
+    "body": "GitHub system sans-serif"
+  },
+  "presets": {
+    "void-purple": {
+      "background": "0D1117",
+      "accent": "A78BFA",
+      "secondary": "C4B5FD",
+      "text": "C9D1D9",
+      "muted": "8B949E",
+      "badgeText": "FFFFFF"
+    },
+    "cyber-neon": {
+      "background": "080D0A",
+      "accent": "39FF14",
+      "secondary": "00DFA2",
+      "text": "D7FBE5",
+      "muted": "79A88A",
+      "badgeText": "061009"
+    },
+    "arctic": {
+      "background": "F4F8FC",
+      "accent": "2563EB",
+      "secondary": "0EA5E9",
+      "text": "172554",
+      "muted": "64748B",
+      "badgeText": "FFFFFF"
+    },
+    "crimson-ops": {
+      "background": "12090D",
+      "accent": "FB3158",
+      "secondary": "FF718D",
+      "text": "FCE7EC",
+      "muted": "B78A95",
+      "badgeText": "FFFFFF"
+    },
+    "matrix": {
+      "background": "050B07",
+      "accent": "00FF66",
+      "secondary": "A3FFBF",
+      "text": "D8FFE6",
+      "muted": "6D9D7C",
+      "badgeText": "031006"
+    }
+  }
+}
