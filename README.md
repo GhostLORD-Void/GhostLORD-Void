@@ -21,11 +21,18 @@
     <a href="#-featured-builds">Featured builds</a> ·
     <a href="#-capability-map">Capability map</a> ·
     <a href="#-engineering-standards">Standards</a> ·
-    <a href="#-connect">Connect</a>
+    <a href="#-connect">Connect</a> ·
+    <a href="THEMES.md">Customize theme</a>
   </p>
 </div>
 
 ---
+
+## 00 / THEME CONTROL
+
+Want a different visual identity? The profile includes five ready-made palettes and editable design tokens. Open the [Theme Studio guide](THEMES.md) to switch presets or customize your own colors, banner, badges, and stats styling.
+
+**Active preset:** Void Purple · **Config:** [`theme.json`](theme.json)
 
 ## 01 / SYSTEM PROFILE
 
