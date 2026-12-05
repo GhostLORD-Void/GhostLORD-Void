@@ -1,65 +1,110 @@
 <div align="center">
-  <img src="assets/ghostlord-void-banner-v2.svg" alt="GhostLORD-Void — Professional AI and Cybersecurity Developer Ecosystem" width="100%">
+
+  <img src="assets/ghostlord-void-banner-v2.svg" alt="GhostLORD-Void — AI, cybersecurity and automation" width="100%">
+
+  <p>
+    <a href="https://github.com/GhostLORD-Void"><img src="https://img.shields.io/badge/GitHub-GhostLORD--Void-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+    <img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20SECURITY-7C3AED?style=for-the-badge" alt="Focus">
+    <img src="https://img.shields.io/badge/BUILD-OPEN%20SOURCE-16A34A?style=for-the-badge" alt="Open source">
+  </p>
 
   # GhostLORD-Void
 
-  **Professional AI & Cybersecurity Developer Ecosystem**
+  **AI Engineer · Security-minded Developer · Automation Builder**
 
-  **BUILD INTELLIGENT. SECURE BY DESIGN.**
+  *I build practical tools at the intersection of intelligent systems, developer workflows, and defensive security.*
 
-  *AI Development · Cybersecurity · Automation · Open Source*
+  [Explore projects](#-selected-work) · [Technical focus](#-toolkit) · [Principles](#-how-i-build) · [Connect](#-connect)
 
-  [Projects](#featured-projects) · [Technical focus](#technical-focus) · [Engineering principles](#engineering-principles) · [Contact](#contact)
 </div>
 
 ---
 
-## Ecosystem
+## // About
 
-GhostLORD-Void is an independent developer ecosystem for building practical AI-powered software, security-conscious developer tools, and responsible automation. It brings projects, experiments, documentation, and reusable engineering practices together under one identity.
+I’m an independent developer exploring how AI, APIs, and automation can make software more capable without making it harder to understand or secure.
 
-The focus is on useful implementations, transparent limitations, maintainable code, and secure-by-default design—not unsupported claims.
-
-## About
-
-I build and experiment with developer tools, AI integrations, automation workflows, and defensive security projects. My work focuses on turning ideas into understandable, testable software with clear setup instructions and responsible defaults.
-
-- **AI development:** model integrations, agent workflows, and MCP-based tooling
-- **Cybersecurity:** defensive security concepts, secure configuration, and authorized testing
-- **Automation:** practical workflows, APIs, and command-line tools
-- **Engineering:** Python, JavaScript, documentation, version control, and automated checks
-
-## Featured projects
-
-| Project | Overview | Primary focus |
-|---|---|---|
-| [APEX Cyber Intelligence](https://github.com/GhostLORD-Void/apex-cyber-intelligence) | Security-oriented developer tooling and CLI/MCP experiments | Python · Security tooling |
-| [UNIT-X2 Instagram MCP](https://github.com/GhostLORD-Void/unitx2-instagram-mcp.) | Read-only MCP scaffold designed around Meta's official Instagram Graph API | JavaScript · MCP · API integration |
-| [REA Ω](https://github.com/GhostLORD-Void/rea-omega) | Python project with automated tests and security guidance | Python · Testing |
-
-## Technical focus
+My work moves between **AI integrations and agent workflows**, **MCP-based tooling**, **defensive security experiments**, and **developer-focused automation**. I value working software, clear documentation, testable changes, and honest descriptions of what a project does.
 
 ```text
-Languages       Python · JavaScript
-AI & interfaces Model integrations · Agents · APIs · MCP
-Tooling         CLI · Automation · Developer workflows
-Practices       Git · Automated testing · Documentation
-Priorities      Security · Reliability · Responsible automation
+GHOSTLORD-VOID
+├── build       AI integrations · agents · MCP
+├── secure      defensive security · safe defaults
+├── automate    APIs · CLI tools · repeatable workflows
+└── improve     testing · documentation · open source
 ```
 
-## Engineering principles
+## // Selected work
 
-1. **Security by default** — keep credentials out of source code and use environment-based configuration.
-2. **Authorized use only** — build for legitimate access, defensive work, and documented APIs.
-3. **Testable changes** — prefer small, reviewable updates with meaningful checks.
-4. **Clear documentation** — explain setup, limitations, and intended use.
-5. **Evidence over hype** — describe what a project does, not what it cannot prove.
+A few projects from the ecosystem:
 
-## Contact
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GhostLORD-Void/apex-cyber-intelligence">APEX Cyber Intelligence</a></h3>
+      <p>Security-oriented developer tooling and CLI/MCP experiments.</p>
+      <sub>Python · Security tooling</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GhostLORD-Void/async-crawlforge">Async CrawlForge</a></h3>
+      <p>An async-focused project exploring web crawling and data workflows.</p>
+      <sub>Async · Automation</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GhostLORD-Void/unitx2-instagram-mcp.">UNIT-X2 Instagram MCP</a></h3>
+      <p>Read-only MCP scaffold designed around Meta’s official Instagram Graph API.</p>
+      <sub>JavaScript · MCP · APIs</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GhostLORD-Void/rea-omega">REA Ω</a></h3>
+      <p>Python project with automated tests and security guidance.</p>
+      <sub>Python · Testing</sub>
+    </td>
+  </tr>
+</table>
 
-- GitHub: [@GhostLORD-Void](https://github.com/GhostLORD-Void)
-- Open an issue in the relevant repository for project questions or suggestions.
+<p align="right"><a href="https://github.com/GhostLORD-Void?tab=repositories">Browse all repositories ↗</a></p>
+
+## // Toolkit
+
+| Area | Current focus |
+|---|---|
+| **Languages** | Python · JavaScript |
+| **AI & integrations** | Model integrations · Agent workflows · MCP · APIs |
+| **Automation** | CLI tools · Async workflows · Developer tooling |
+| **Security** | Defensive security · Secure configuration · Authorized testing |
+| **Engineering** | Git · Automated tests · Documentation |
+
+## // How I build
+
+- **Secure by default** — secrets stay out of source code; configuration is explicit.
+- **Responsible by design** — security work is defensive, authorized, and clearly scoped.
+- **Test what matters** — prefer small, reviewable changes and meaningful checks.
+- **Document the edges** — setup, limitations, and intended use should be easy to find.
+- **Evidence over hype** — claims should match the implementation.
+
+## // GitHub activity
 
 <div align="center">
-  <sub>GHOSTLORD-VOID · PROFESSIONAL AI & CYBERSECURITY DEVELOPER ECOSYSTEM</sub>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GhostLORD-Void&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhostLORD-Void&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=C9D1D9" alt="Most used languages">
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=GhostLORD-Void&hide_border=true&background=0D1117&ring=A78BFA&fire=C4B5FD&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak">
+</div>
+
+## // Connect
+
+Have an idea involving AI tooling, developer automation, or responsible security engineering?
+
+- **GitHub:** [@GhostLORD-Void](https://github.com/GhostLORD-Void)
+- **Projects & discussions:** Open an issue in the relevant repository.
+
+<div align="center">
+
+  <sub>BUILD INTELLIGENT · SECURE BY DESIGN · SHIP WITH PURPOSE</sub>
+
 </div>
