@@ -61,26 +61,38 @@ A selected slice of the ecosystem. Each project has a different job.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 — <a href="https://github.com/GhostLORD-Void/apex-cyber-intelligence">APEX Cyber Intelligence</a></h3>
-      <p>Security-oriented developer tooling with CLI and MCP experiments.</p>
-      <p><sub>PYTHON · SECURITY · TOOLING</sub></p>
+      <h3>01 — <a href="https://github.com/GhostLORD-Void/VenomForge">VenomForge</a></h3>
+      <p>Android Termux ARM64 reverse-engineering suite with JADX wrappers, Ghidra port, and ELF tooling.</p>
+      <p><sub>ARM64 · TERMUX · REVERSE ENGINEERING</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 — <a href="https://github.com/GhostLORD-Void/async-crawlforge">Async CrawlForge</a></h3>
-      <p>Async-first exploration of crawling, collection, and data workflows.</p>
-      <p><sub>ASYNC · DATA · AUTOMATION</sub></p>
+      <h3>02 — <a href="https://github.com/GhostLORD-Void/apex-cyber-intelligence">APEX Cyber Intelligence</a></h3>
+      <p>Security-oriented Python tooling and CLI/MCP experiments for defensive workflows.</p>
+      <p><sub>PYTHON · SECURITY · CLI &amp; MCP</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 — <a href="https://github.com/GhostLORD-Void/unitx2-instagram-mcp.">UNIT-X2 Instagram MCP</a></h3>
-      <p>Read-only MCP scaffold designed around Meta’s official Instagram Graph API.</p>
-      <p><sub>JAVASCRIPT · MCP · API INTEGRATION</sub></p>
+      <h3>03 — <a href="https://github.com/GhostLORD-Void/async-crawlforge">Async CrawlForge</a></h3>
+      <p>Asynchronous web crawling and data extraction pipeline in Python.</p>
+      <p><sub>PYTHON · ASYNC · AUTOMATION</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 — <a href="https://github.com/GhostLORD-Void/rea-omega">REA Ω</a></h3>
-      <p>Python project with automated tests and security guidance.</p>
-      <p><sub>PYTHON · TESTING · ENGINEERING</sub></p>
+      <h3>04 — <a href="https://github.com/GhostLORD-Void/OMNIRECON-NEXUS-X">OMNIRECON NEXUS X</a></h3>
+      <p>Reconnaissance and security intelligence workflow toolkit for authorized research.</p>
+      <p><sub>RECON · SECURITY · WORKFLOWS</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 — <a href="https://github.com/GhostLORD-Void/mahakaal-digital">Mahakaal Digital</a></h3>
+      <p>Digital brand showcase, landing page, and dark cyberpunk visual assets.</p>
+      <p><sub>WEB · BRAND · DESIGN</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 — <a href="https://github.com/GhostLORD-Void/ai-agent-connectors-plugins">AI Agent Connectors &amp; Plugins</a></h3>
+      <p>Connectors, plugins, and integration modules for extensible AI agents.</p>
+      <p><sub>AI AGENTS · PLUGINS · INTEGRATIONS</sub></p>
     </td>
   </tr>
 </table>
