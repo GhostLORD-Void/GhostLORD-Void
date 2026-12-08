@@ -1,15 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">GhostLORD Void — Mahakaal Digital Banner</title>
+<desc id="desc">A cosmic violet developer identity banner with a trident, moon, temple silhouette and the GhostLORD Void wordmark.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05040c"/><stop offset=".52" stop-color="#16052c"/><stop offset="1" stop-color="#030712"/></linearGradient>
- <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a855f7"/><stop offset=".5" stop-color="#ec4899"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8b5cf6" stroke-opacity=".15"/></pattern>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#05030a"/><stop offset=".55" stop-color="#10051d"/><stop offset="1" stop-color="#030208"/></linearGradient>
+  <linearGradient id="violet" x1="0" x2="1"><stop stop-color="#7c3aed"/><stop offset=".52" stop-color="#d946ef"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  <radialGradient id="moon"><stop stop-color="#f5eaff"/><stop offset=".52" stop-color="#d8b4fe"/><stop offset="1" stop-color="#7e22ce" stop-opacity=".08"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="stars" width="113" height="73" patternUnits="userSpaceOnUse"><circle cx="12" cy="18" r="1" fill="#e9d5ff" opacity=".7"/><circle cx="74" cy="51" r=".8" fill="#c084fc" opacity=".8"/><circle cx="101" cy="9" r=".6" fill="#fff" opacity=".6"/></pattern>
 </defs>
-<rect width="1200" height="320" fill="url(#bg)"/><rect width="1200" height="320" fill="url(#grid)"/>
-<g fill="none" stroke="url(#neon)" stroke-width="2" opacity=".55"><path d="M0 70H190l28 28h90M1200 70h-150l-35 35H930M0 260h220l35-35h80M1200 260h-210l-32-32h-70"/></g>
-<g filter="url(#glow)" fill="none" stroke="#a855f7" stroke-width="3" opacity=".8"><path d="M820 35l-25 40h25l-18 42 55-58h-27l20-24z"/><circle cx="1080" cy="150" r="90" stroke-opacity=".3"/><circle cx="1080" cy="150" r="72" stroke-opacity=".5"/></g>
-<g text-anchor="middle" font-family="Arial,sans-serif"><text x="420" y="120" fill="#f8fafc" font-size="68" font-weight="900" letter-spacing="3">GHOSTLORD</text><text x="420" y="184" fill="#c084fc" font-size="56" font-weight="900" letter-spacing="8">VOID</text><text x="420" y="230" fill="#e2e8f0" font-size="18" letter-spacing="5">BUILD  •  AUTOMATE  •  SECURE  •  INNOVATE</text></g>
-<g transform="translate(925 72)" filter="url(#glow)"><path d="M80 5l18 25 30 5-20 22 5 30-33-14-33 14 5-30-20-22 30-5z" fill="#1e0b3c" stroke="#c084fc" stroke-width="3"/><path d="M47 75q33-55 66 0l18 62H29z" fill="#080611" stroke="#a855f7" stroke-width="3"/><path d="M52 87l20 9 8-14 8 14 20-9" fill="none" stroke="#22d3ee" stroke-width="4"/><path d="M60 108h12m16 0h12" stroke="#c084fc" stroke-width="5" stroke-linecap="round"/></g>
-<g fill="#c4b5fd" font-family="Arial,sans-serif" font-size="15" letter-spacing="2"><text x="70" y="75">AI DEVELOPMENT</text><text x="70" y="103">DEFENSIVE SECURITY</text><text x="70" y="131">OPEN SOURCE</text><text x="70" y="159">PYTHON • MCP • AUTOMATION</text></g>
-<path d="M0 300H1200" stroke="url(#neon)" stroke-width="3" filter="url(#glow)"/>
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect width="1200" height="320" fill="url(#stars)"/>
+<path d="M0 245Q170 190 330 248T650 226T930 228T1200 190V320H0Z" fill="#090511"/>
+<path d="M0 265Q190 205 365 270T710 244T1200 235" fill="none" stroke="#8b5cf6" stroke-opacity=".38" stroke-width="2"/>
+<g opacity=".22" fill="none" stroke="#a855f7"><path d="M0 58H250l25 20h120M1200 62H980l-28 20H860M0 286h250l25-20h80M1200 284H970l-25-18h-95"/></g>
+<circle cx="940" cy="125" r="104" fill="url(#moon)" opacity=".9" filter="url(#glow)"/>
+<circle cx="940" cy="125" r="89" fill="none" stroke="#e9d5ff" stroke-opacity=".48" stroke-width="1.5"/>
+<g fill="#10091a" stroke="#a855f7" stroke-width="2" opacity=".95">
+  <path d="M1020 254V159h18v-24h10v24h18v95h-46z"/><path d="M1004 159l43-45 43 45z"/><path d="M1033 136v-28h28v28M1047 90V68h8v22" fill="none"/>
+  <path d="M1090 254V186h13v-18h8v18h13v68z"/><path d="M1081 168l26-30 26 30z"/>
+</g>
+<g transform="translate(910 23)" filter="url(#glow)" fill="none" stroke="#d8b4fe" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30 106Q45 68 83 65Q121 69 136 106M44 101Q83 119 122 101" stroke-width="4"/>
+  <path d="M83 66Q62 42 82 17Q103 42 83 66M83 20V2M83 66V149" stroke="#f5d0fe" stroke-width="5"/>
+  <path d="M83 30Q52 5 43 22Q38 39 64 48M83 30Q114 5 123 22Q128 39 102 48" stroke="#c084fc" stroke-width="4"/>
+  <path d="M62 146Q83 162 104 146M66 158Q83 171 100 158" stroke-width="3"/>
+</g>
+<g transform="translate(785 210)" opacity=".92" fill="#08050d" stroke="#a855f7" stroke-width="2">
+  <path d="M0 57Q8 19 39 10L55 0l14 15 22-4 15 18 25 8 17 22H0z"/>
+  <path d="M40 13l-6-20 20 13M91 14l12-19 3 25" fill="#0b0712"/>
+  <path d="M55 31l10 3-8 5M90 31l10 3-8 5" fill="none" stroke="#d946ef" stroke-width="3"/>
+</g>
+<g text-anchor="start" font-family="Arial,Helvetica,sans-serif">
+  <text x="64" y="54" fill="#d946ef" font-size="15" font-weight="700" letter-spacing="4">ॐ नमः शिवाय</text>
+  <text x="58" y="145" fill="#f5f0ff" font-size="76" font-weight="900" letter-spacing="-3">Ghost</text>
+  <text x="322" y="145" fill="url(#violet)" font-size="76" font-weight="900" letter-spacing="-3">LORD</text>
+  <text x="64" y="198" fill="#c084fc" font-size="36" font-weight="800" letter-spacing="8">VOID</text>
+  <path d="M64 216H590" stroke="url(#violet)" stroke-width="3" filter="url(#glow)"/>
+  <text x="64" y="251" fill="#f5f0ff" font-size="16" letter-spacing="5">BUILD  •  AUTOMATE  •  INNOVATE</text>
+  <text x="64" y="289" fill="#b9a9c9" font-size="12" letter-spacing="2">AI / ML   ·   CYBERSECURITY   ·   OPEN SOURCE   ·   DEVELOPER TOOLS</text>
+</g>
+<g transform="translate(625 270)" fill="none" stroke="#a855f7" stroke-width="2" opacity=".85"><path d="M0 0h88m-10-8 10 8-10 8"/><path d="M-18 0h-22m8-8-8 8 8 8"/></g>
+<path d="M0 314H1200" stroke="url(#violet)" stroke-width="3" filter="url(#glow)"/>
 </svg>
