@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="assets/ghostlord-void-banner-exact.png" alt="GhostLORD-Void Banner" width="100%">
 </div>
 
 <div align="center">
