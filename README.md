@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/ghostlord-void-banner-v2.svg" alt="GhostLORD-Void — AI, cybersecurity and automation" width="100%">
+  <img src="assets/ghostlord-void-banner.png" alt="GhostLORD-Void — AI, cybersecurity and automation" width="100%">
 
   <br>
 
