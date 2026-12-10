@@ -217,3 +217,5 @@ img{max-width:100%;height:auto}
   .stat-item img{width:34px;height:34px}
   .quick-card,.project-card{border-width:1px;border-radius:10px}
 }
+/* Blend the extracted icon tiles into the card surface; keep the glyph edges crisp */
+.quick-icon-image,.trait-icon,.stat-item img,.social-links img{mix-blend-mode:screen!important}
