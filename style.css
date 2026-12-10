@@ -341,3 +341,9 @@ img,svg,video,canvas{max-width:100%}
   .hero-actions{flex-wrap:wrap}
   .button{max-width:100%}
 }
+
+/* Center the About message and its call-to-action */
+.about-copy{text-align:center}
+.about-copy h2,.about-copy p{margin-left:auto;margin-right:auto}
+.about-copy p{max-width:620px}
+.about-copy .button{display:inline-flex;margin-left:auto;margin-right:auto}
