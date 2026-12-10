@@ -280,3 +280,18 @@ img{max-width:100%;height:auto}
 .quick-card small{grid-column:1;grid-row:3;justify-self:center;text-align:center;line-height:1.2}
 @media(max-width:1050px){.quick-card{grid-template-rows:42px auto auto;row-gap:3px}.quick-card .quick-icon-image{width:40px!important;height:40px!important;min-width:40px;min-height:40px}}
 @media(max-width:700px){.quick-card{grid-template-rows:42px auto auto}.quick-card .quick-icon-image{width:40px!important;height:40px!important;min-width:40px;min-height:40px}}
+
+/* Transparent feature glyphs: no baked square tile, no screen-blend offset */
+.quick-card .quick-icon-image{
+  width:48px!important;height:48px!important;
+  object-fit:contain!important;object-position:center!important;
+  mix-blend-mode:normal!important;
+  background:transparent!important;
+  filter:drop-shadow(0 0 6px rgba(196,0,255,.5));
+}
+@media(max-width:1050px){.quick-card .quick-icon-image{width:44px!important;height:44px!important}}
+@media(max-width:700px){.quick-card .quick-icon-image{width:44px!important;height:44px!important}}
+@media(max-width:700px){
+  .hero{min-height:320px!important;padding-bottom:18px!important}
+  .hero-visual{height:330px!important}
+}
