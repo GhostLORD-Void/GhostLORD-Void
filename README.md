@@ -9,7 +9,7 @@
   <br><br>
 
   <img src="https://img.shields.io/badge/AI-ENGINEERING-D946EF?style=for-the-badge&logo=openai&logoColor=white" alt="AI Engineering">
-  <img src="https://img.shields.io/badge/DEFENSIVE-SECURITY-8B5CF6?style=for-the-badge&logo=盾&logoColor=white" alt="Defensive Security">
+  <img src="https://img.shields.io/badge/DEFENSIVE-SECURITY-8B5CF6?style=for-the-badge" alt="Defensive Security">
   <img src="https://img.shields.io/badge/OPEN-SOURCE-C084FC?style=for-the-badge&logo=github&logoColor=white" alt="Open Source">
 
   <h1>GhostLORD <span>VOID</span></h1>
@@ -152,7 +152,7 @@ Have a concrete idea around AI tooling, developer automation, or responsible sec
 
 <div align="center">
   <a href="https://github.com/GhostLORD-Void">
-    <img src="https://img.shields.io/badge/FOLLOW-GhostLORD--Void- D946EF?style=for-the-badge&logo=github&logoColor=white" alt="Follow GhostLORD-Void">
+    <img src="https://img.shields.io/badge/FOLLOW-GhostLORD--Void-D946EF?style=for-the-badge&logo=github&logoColor=white" alt="Follow GhostLORD-Void">
   </a>
   <p><b>Collaboration:</b> Open an issue in the repository closest to your idea.</p>
   <p><sub>ॐ &nbsp; BUILD INTELLIGENT · AUTOMATE THE REPEATABLE · SECURE THE IMPORTANT &nbsp; ॐ</sub></p>
