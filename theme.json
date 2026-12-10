@@ -1,5 +1,5 @@
 {
-  "activePreset": "matrix",
+  "activePreset": "void-purple",
   "banner": "assets/ghostlord-void-banner-v2.svg",
   "typography": {
     "heading": "JetBrains Mono",
@@ -7,11 +7,11 @@
   },
   "presets": {
     "void-purple": {
-      "background": "0D1117",
-      "accent": "A78BFA",
-      "secondary": "C4B5FD",
-      "text": "C9D1D9",
-      "muted": "8B949E",
+      "background": "080510",
+      "accent": "D946EF",
+      "secondary": "C084FC",
+      "text": "F5F0FF",
+      "muted": "B9A9C9",
       "badgeText": "FFFFFF"
     },
     "cyber-neon": {
