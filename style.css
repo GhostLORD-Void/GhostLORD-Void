@@ -178,3 +178,8 @@ img{max-width:100%;height:auto}
  .hero-visual{top:-12px!important}
  .quick-icon-image{width:40px;height:40px;object-position:50% 30%}
 }
+
+/* Crop milestone glyphs from the supplied high-resolution icon tiles */
+.stat-item img{width:34px;height:36px;object-fit:none;object-position:50% 20%;mix-blend-mode:screen;filter:drop-shadow(0 0 6px rgba(196,0,255,.5))}
+.brand-symbol img,.hero-brand-title img{mix-blend-mode:normal}
+@media(max-width:700px){.stat-item img{width:30px;height:32px;object-position:50% 20%}}
