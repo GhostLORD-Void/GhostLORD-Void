@@ -309,3 +309,7 @@ img{max-width:100%;height:auto}
 .quick-card>.quick-icon-image{position:relative!important;left:50%!important;top:auto!important;transform:translateX(-50%)!important;grid-column:1!important;grid-row:1!important;display:block!important;width:52px!important;height:52px!important;min-width:52px!important;min-height:52px!important;max-width:52px!important;max-height:52px!important;margin:0!important;padding:0!important;object-fit:contain!important;object-position:50% 50%!important;mix-blend-mode:normal!important;filter:drop-shadow(0 0 7px rgba(196,0,255,.48))!important}
 .quick-card>strong{grid-column:1!important;grid-row:2!important;justify-self:center!important;text-align:center!important}
 .quick-card>small{grid-column:1!important;grid-row:3!important;justify-self:center!important;text-align:center!important}
+
+/* Final correction: do not offset grid items with relative left/transform */
+.quick-card{grid-template-columns:minmax(0,1fr)!important;justify-items:center!important}
+.quick-card>.quick-icon-image{position:static!important;left:auto!important;right:auto!important;transform:none!important;justify-self:center!important;align-self:center!important;margin-inline:auto!important}
