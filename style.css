@@ -164,3 +164,17 @@ img{max-width:100%;height:auto}
  .quick-icon-image{width:40px;height:40px}
  .quick-card{min-height:100px}
 }
+
+/* Crop the original high-resolution feature tiles to their central glyphs */
+.quick-icon-image{width:40px;height:40px;object-fit:none;object-position:50% 30%;mix-blend-mode:screen;filter:drop-shadow(0 0 7px rgba(196,0,255,.5))}
+.trait-icon{object-fit:none;object-position:50% 30%;mix-blend-mode:screen}
+.site-header .brand-symbol img,.footer-brand .brand-symbol img,.hero-brand-title img{mix-blend-mode:screen}
+@media(max-width:1050px){
+ .hero{padding-top:12px!important;min-height:380px!important}
+ .hero-visual{top:-14px!important}
+}
+@media(max-width:700px){
+ .hero{padding-top:10px!important;min-height:390px!important}
+ .hero-visual{top:-12px!important}
+ .quick-icon-image{width:40px;height:40px;object-position:50% 30%}
+}
