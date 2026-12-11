@@ -147,7 +147,7 @@ Selected projects from the GhostLORD-Void ecosystem.
   <br><br>
   <img width="94%" src="https://streak-stats.demolab.com?user=GhostLORD-Void&hide_border=true&background=080510&ring=A855F7&fire=C4B5FD&currStreakLabel=F5F0FF&sideLabels=F5F0FF&dates=B9A9C9" alt="GitHub contribution streak">
   <br><br>
-  <img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=GhostLORD-Void&bg_color=080510&color=C4B5FD&line=A855F7&point=F5F0FF&area=true&hide_border=true" alt="GitHub contribution activity graph">
+  <img width="94%" src="https://ghchart.rshah.org/A855F7/GhostLORD-Void" alt="GitHub contribution activity chart">
 </div>
 
 ## ☽ CONNECT
