@@ -360,7 +360,7 @@ body{background-color:var(--forge-ink)}
 .forge-corner b{color:#f5efff;font-weight:700}
 section[data-forge-section]{position:relative;isolation:isolate}
 section[data-forge-section]>.section-wrap:after{content:"";position:absolute;left:0;top:0;width:1px;height:100%;background:linear-gradient(180deg,transparent,rgba(157,78,221,.55),transparent);opacity:.5;pointer-events:none}
-[data-ink]{--ink-progress:0;clip-path:inset(0 calc((1 - var(--ink-progress))*100%) 0 0);transform:translate3d(0,calc((1 - var(--ink-progress))*16px),0);filter:brightness(calc(.62 + var(--ink-progress)*.38));transition:filter .12s linear;will-change:clip-path,transform}
+[data-ink]{--ink-hidden:100%;--ink-offset:16px;--ink-brightness:.62;clip-path:inset(0 var(--ink-hidden) 0 0);transform:translate3d(0,var(--ink-offset),0);filter:brightness(var(--ink-brightness));transition:filter .12s linear;will-change:clip-path,transform}
 [data-ink].ink-static{clip-path:none;transform:none;filter:none}
 .project-card[data-ink],.quick-card[data-ink],.stat-item[data-ink],.value-item[data-ink]{clip-path:inset(0 calc((1 - var(--ink-progress))*100%) 0 0)}
 .hero .hero-copy>*{animation:forge-type .85s both;animation-delay:calc(var(--forge-order,0)*100ms)}
