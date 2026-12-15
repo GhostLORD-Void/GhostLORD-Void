@@ -18,10 +18,10 @@
   <img src="https://img.shields.io/badge/AUTOMATION-SYSTEMS-6D28D9?style=flat-square&logo=gnubash&logoColor=white" alt="Automation">
   <img src="https://img.shields.io/badge/OPEN-SOURCE-C4B5FD?style=flat-square&logo=github&logoColor=111827" alt="Open source">
 
-  <h1>GHOSTLORD <span>VOID</span></h1>
+  <h1>⟁ GHOSTLORD <span>VOID</span></h1>
   <h3>AI Engineer&nbsp; · &nbsp;Security-minded Developer&nbsp; · &nbsp;Automation Builder</h3>
-  <p><b>Turning complex ideas into useful, reliable and secure tools.</b></p>
-  <sub>ॐ &nbsp; BUILD INTELLIGENT &nbsp; · &nbsp; AUTOMATE THE REPEATABLE &nbsp; · &nbsp; SECURE THE IMPORTANT &nbsp; ॐ</sub>
+  <p><b>CREATE. CONQUER.</b><br>Turning complex ideas into useful, reliable and secure tools.</p>
+  <sub>⟁ &nbsp; CREATE. CONQUER. &nbsp; · &nbsp; OPEN SOURCE &nbsp; · &nbsp; AI & CYBERSECURITY &nbsp; ⟁</sub>
 
 </div>
 
