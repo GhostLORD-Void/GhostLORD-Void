@@ -82,7 +82,9 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
       const start = window.innerHeight * .88;
       const end = window.innerHeight * .28;
       const value = Math.max(0,Math.min(1,(start - rect.top)/(start-end)));
-      el.style.setProperty("--ink-progress",value.toFixed(3));
+      el.style.setProperty("--ink-hidden",((1-value)*100).toFixed(2)+"%");
+      el.style.setProperty("--ink-offset",((1-value)*16).toFixed(2)+"px");
+      el.style.setProperty("--ink-brightness",(0.62+value*0.38).toFixed(3));
     });
   };
   const requestUpdate = () => {
