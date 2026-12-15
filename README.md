@@ -9,6 +9,7 @@
   <br><br>
 
   <a href="https://github.com/GhostLORD-Void?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"></a>
+  <a href="https://ghostlord-void.github.io/"><img src="https://img.shields.io/badge/ENTER-SCROLL--TO--FORGE-9D4EDD?style=for-the-badge&logo=githubpages&logoColor=white" alt="Enter the scroll-to-forge portfolio"></a>
   <a href="#connect"><img src="https://img.shields.io/badge/CONNECT-OPEN-27213A?style=for-the-badge&logo=github&logoColor=C4B5FD" alt="Connect"></a>
 
   <br><br>
