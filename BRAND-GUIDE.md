@@ -1,49 +1,73 @@
 # GhostLORD-Void Brand Guide
 
-## Brand identity
+## Canonical identity
 
-**Primary identity:** GhostLORD-Void
-**Ecosystem descriptor:** Professional AI & Cybersecurity Developer Ecosystem
-**Core tagline:** BUILD INTELLIGENT. SECURE BY DESIGN.
-**Supporting descriptor:** AI DEVELOPMENT · CYBERSECURITY · AUTOMATION · OPEN SOURCE
+- **Brand:** GhostLORD Void
+- **GitHub handle:** GhostLORD-Void
+- **Signature mark:** ⟁
+- **Primary tagline:** CREATE. CONQUER.
+- **Descriptor:** Independent Developer · Open Source · AI · Cybersecurity · Next-Gen Technology
 
 ## Positioning
 
-GhostLORD-Void is an independent developer ecosystem bringing together practical AI development, defensive cybersecurity, responsible automation, and open-source engineering. The identity represents a collection of projects, experiments, tools, and documentation—not a claim of certification, commercial scale, or guaranteed security outcomes.
+GhostLORD Void is an independent developer identity and open-source ecosystem. It brings together practical AI engineering, defensive cybersecurity, automation, developer tools, and experimental next-generation technology.
+
+The brand represents work in progress as well as released projects. Project descriptions must accurately distinguish prototypes, experiments, active development, and production-ready software.
 
 ## Brand pillars
 
-1. **Practical AI** — model integrations, agent workflows, and MCP-based tools.
-2. **Defensive security** — secure configuration, authorized testing, and responsible research.
-3. **Responsible automation** — useful workflows built around documented APIs and legitimate access.
-4. **Open engineering** — maintainable code, clear documentation, and testable changes.
+1. **Create** — build useful software, tools, and experiences.
+2. **Conquer complexity** — simplify difficult technical workflows through engineering.
+3. **Secure by design** — prioritize defensive security and responsible research.
+4. **Open source** — share reproducible work, documentation, and learning.
 
-## Visual system
+## Visual identity
 
-| Token | Value | Use |
+| Token | Value | Usage |
 |---|---|---|
-| Void | `#080811` | Primary background |
-| Neon Violet | `#A855F7` | Primary accent |
-| Electric Cyan | `#22D3EE` | Secondary accent |
-| Soft White | `#F8FAFC` | Main text |
-| Muted Gray | `#A1A1AA` | Supporting text |
+| Obsidian | `#050505` | Primary background |
+| Void | `#0A0A0A` | Secondary surfaces |
+| Violet | `#9D4EDD` | Signature accent |
+| Deep violet | `#7B2CBF` | Secondary accent |
+| White | `#FFFFFF` | Primary text |
+| Muted | `#A1A1AA` | Supporting text |
+| Border | `rgba(255,255,255,0.08)` | Dividers and outlines |
 
-Use near-black surfaces, restrained violet/cyan highlights, angular geometry, and monospace technical labels. Keep contrast high and layouts readable.
+Use restrained violet accents. Avoid excessive neon, generic gradients, and unnecessary glass effects. Prefer strong typography, precise spacing, angular geometry, and clear information hierarchy.
 
 ## Voice
 
-Concise, technical, confident, and evidence-led. Describe capabilities accurately. Avoid unverifiable claims such as “unhackable”, “elite hacker”, or guaranteed protection.
+Confident, technical, direct, and evidence-led. Be ambitious without making unverifiable claims. Never describe a project as production-ready, secure, or widely adopted unless evidence supports it.
 
-## Asset usage
+## Signature system
 
-- `assets/ghostlord-void-mark.svg`: compact brand mark.
-- `assets/ghostlord-void-banner.svg`: original GitHub/social header.
-- `assets/ghostlord-void-banner-v2.svg`: current preferred GitHub profile banner.
-- `assets/ghostlord-avatar.svg`: avatar artwork asset.
+Primary lockup:
 
-## Consistency rules
+```text
+⟁ GHOSTLORD VOID
+CREATE. CONQUER.
+OPEN SOURCE · AI · CYBERSECURITY · NEXT-GEN TECHNOLOGY
+```
 
-- Use **GhostLORD-Void** as the canonical spelling.
-- Use **Professional AI & Cybersecurity Developer Ecosystem** as the ecosystem descriptor.
-- Keep project descriptions factual and aligned with their actual implementation status.
-- Never publish credentials, private user data, or unsupported security claims.
+Use the signature consistently in profile documentation, project READMEs, social banners, and release graphics. Keep the mark and wordmark readable at small sizes.
+
+## Assets
+
+- `assets/ghostlord-void-mark.svg` — compact signature mark.
+- `assets/ghostlord-void-banner.svg` — original banner.
+- `assets/ghostlord-void-banner-v2.svg` — alternate GitHub banner.
+- `assets/ghostlord-avatar.svg` — avatar artwork.
+- `assets/ghostlord-void-banner.png` — profile README banner.
+
+## Repository standards
+
+- Use **GhostLORD Void** as the public-facing brand and **GhostLORD-Void** for the GitHub handle.
+- Every public repository should have a clear description, useful README, setup instructions, license status, and contribution guidance where appropriate.
+- Pin only representative, maintained, and clearly described projects.
+- Keep badges factual; do not imply certifications, security guarantees, or adoption metrics.
+- Credit third-party assets and dependencies.
+- Never publish credentials, private user data, or secrets.
+
+## Recognition principle
+
+Recognition comes from consistent identity plus useful, maintained public work. Prioritize releases, clear documentation, issue responses, contribution-friendly projects, and transparent progress over vanity metrics.
