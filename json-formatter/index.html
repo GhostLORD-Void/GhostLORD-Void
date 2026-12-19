@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free JSON formatter & validator | GhostLORD</title><meta name="description" content="Format or minify JSON locally. Keep large integers, duplicate keys and escape sequences intact."><link rel="canonical" href="https://ghostlord-void.github.io/GhostLORD-Void/json-formatter/"><link rel="stylesheet" href="../style.css">
+<style>main{padding:48px 0}h1{font:700 clamp(2rem,4.6vw,4rem)/1.12 Arial;margin:18px 0;letter-spacing:-.045em}section{margin:28px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}textarea{width:100%;height:265px;margin-top:10px;background:#04101e;color:#abf7e9;padding:18px;border:1px solid #497280;border-radius:16px;font:15px/1.55 monospace}button{cursor:pointer}.actions{justify-content:start;margin:12px 0;gap:9px}.button{padding:11px 15px}article{margin:34px 0;max-width:830px}article p{margin:15px 0}article:hover{transform:none}#status{color:var(--mint)}.links a{color:var(--ice)}button:disabled{opacity:.5}label{font-weight:bold}</style></head>
+<body><header><div class="wrap bar"><a class="logo" href="../">Ghost<span>LORD</span></a><a href="https://github.com/GhostLORD-Void">GitHub</a></div></header><main class="wrap">
+<p class="label">Free developer tools</p><h1>JSON formatter & validator</h1><p>Format or minify JSON locally. Keep large integers, duplicate keys and escape sequences intact. Your input stays in this tab.</p>
+<section><div><label>Input<textarea id="input" spellcheck="false"></textarea></label><div class="actions"><button class="button primary" id="go">Format</button><button class="button" id="alt">Minify</button></div></div>
+<div><label>Output<textarea id="output" readonly spellcheck="false"></textarea></label><div class="actions"><button class="button" id="copy">Copy result</button><button class="button" id="reset">Load example</button></div></div></section>
+<p role="status" id="status"></p><article><h2>Format JSON without changing a large ID</h2><p>Paste the example and choose Format. Find the last digit of the ID. It should still be 3. A formatter that parses every number into a JavaScript Number and then prints it again can change this ID to 9007199254740992.</p><p>This tool validates the document with JSON.parse, then adjusts whitespace in the original text. It copies quoted strings and number tokens directly. Minify removes indentation while preserving spaces inside strings.</p><h3>Why did validation fail?</h3><p>Check for a trailing comma, a single-quoted key or a missing double quote. Windows paths inside JSON need doubled backslashes, for example <code>"C:\\tools"</code>. A valid document can still have duplicate keys. Remove them before handing the data to an application that might keep only the last value.</p></article>
+<p class="links"><a href="../assets/mcp/">MCP config generator</a> · <a href="../markdown-table/">Markdown table generator</a></p></main>
+<script>
+const $=id=>document.getElementById(id)
+function convert(s,compact){
+JSON.parse(s)
+const tokens=s.match(/"(?:\\.|[^"\\])*"|[{}\[\],:]|[^\s{}\[\],:"]+/g)
+let level=0,out=''
+const line=()=>compact?'':'\n'+'  '.repeat(level)
+for(let i=0;i<tokens.length;i++){
+ const t=tokens[i]
+ if(t==='{'||t==='['){
+  out+=t
+  if(tokens[i+1]==='}'||tokens[i+1]===']')out+=tokens[++i]
+  else{if(++level>100)throw Error("Nesting exceeds 100 levels.");out+=line()}
+ }else if(t==='}'||t===']'){level--;out+=line()+t}
+ else if(t===',')out+=','+line()
+ else if(t===':')out+=compact?':':': '
+ else out+=t
+}
+return out
+}
+function run(mode){
+ try{
+ let s=$('input').value
+ if(s.length>250000)throw Error('Use a smaller sample (250,000 characters or less).')
+ $('output').value=convert(s,mode)
+ $('status').textContent='Ready to copy.'
+ }catch(e){$('output').value='';$('status').textContent=e.message}
+ $('copy').disabled=!$('output').value
+}
+$('input').oninput=()=>{$('output').value='';$('status').textContent='';$('copy').disabled=true}
+$('go').onclick=()=>run(false)
+$('alt').onclick=()=>run(true)
+$('reset').onclick=()=>{$('input').value="{\"id\":9007199254740993,\"tools\":[\"search\",\"export\"],\"enabled\":true}";run(false)}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('output').value);$('status').textContent='Copied.'}catch{$('output').select();$('status').textContent='Copy the selected text.'}}
+$('reset').click()
+</script></body></html>

@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Markdown table generator | GhostLORD</title><meta name="description" content="Turn tab-separated spreadsheet cells into a GitHub Markdown table. Preview the rows before copying."><link rel="canonical" href="https://ghostlord-void.github.io/GhostLORD-Void/markdown-table/"><link rel="stylesheet" href="../style.css">
+<style>main{padding:48px 0}h1{font:700 clamp(2rem,4.6vw,4rem)/1.12 Arial;margin:18px 0;letter-spacing:-.045em}section{margin:28px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}textarea{width:100%;height:265px;margin-top:10px;background:#04101e;color:#abf7e9;padding:18px;border:1px solid #497280;border-radius:16px;font:15px/1.55 monospace}button{cursor:pointer}.actions{justify-content:start;margin:12px 0;gap:9px}.button{padding:11px 15px}article{margin:34px 0;max-width:830px}article p{margin:15px 0}article:hover{transform:none}#status{color:var(--mint)}.links a{color:var(--ice)}button:disabled{opacity:.5}label{font-weight:bold}</style></head>
+<body><header><div class="wrap bar"><a class="logo" href="../">Ghost<span>LORD</span></a><a href="https://github.com/GhostLORD-Void">GitHub</a></div></header><main class="wrap">
+<p class="label">Free developer tools</p><h1>Markdown table generator</h1><p>Turn tab-separated spreadsheet cells into a GitHub Markdown table. Preview the rows before copying. Your input stays in this tab.</p>
+<section><div><label>Input<textarea id="input" spellcheck="false"></textarea></label><div class="actions"><button class="button primary" id="go">Generate</button><button class="button" id="alt">Right-align last column</button></div></div>
+<div><label>Output<textarea id="output" readonly spellcheck="false"></textarea></label><div class="actions"><button class="button" id="copy">Copy result</button><button class="button" id="reset">Load example</button></div></div></section>
+<p role="status" id="status"></p><article><h2>How to put spreadsheet rows in a GitHub README</h2><p>Select a range with headings in the first row. Copy it from your spreadsheet and paste it here. Each tab starts a new cell. The first line supplies the column names, and the generator adds the separator row GitHub expects.</p><p>For a results table, put counts in the last column and choose Right-align last column. In the generated text, <code>---:</code> aligns that column. The example also shows a vertical bar inside a cell. Its escape prevents GitHub from treating it as an extra column.</p><h3>Check the result</h3><p>Leave a blank line above the table in your README and use GitHub’s Preview tab. Each input row must contain the same number of cells. Replace line breaks within cells with spaces before pasting. This tool reads plain tab-separated text, not quoted CSV.</p></article>
+<p class="links"><a href="../assets/mcp/">MCP config generator</a> · <a href="../json-formatter/">JSON formatter</a></p></main>
+<script>
+const $=id=>document.getElementById(id)
+function convert(s,compact){
+let rows=s.replace(/\r/g,'').replace(/\n+$/,'').split('\n').map(r=>r.split('\t'))
+let n=rows[0].length
+if(n<2||rows.length<2)throw Error('Paste a header and at least one row with tabs between cells.')
+if(rows.some(r=>r.length!==n))throw Error('Each row needs '+n+' cells.')
+let safe=v=>v.trim().replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/[\\|*_[\]~]/g,'\\$&').replace(/\x60/g,'&#96;')
+let lines=rows.map(r=>r.map(safe))
+lines.splice(1,0,rows[0].map((_,i)=>compact&&i===n-1?'---:':'---'))
+return lines.map(r=>'| '+r.join(' | ')+' |').join('\n')
+}
+function run(mode){
+ try{
+ let s=$('input').value
+ if(s.length>250000)throw Error('Use a smaller sample (250,000 characters or less).')
+ $('output').value=convert(s,mode)
+ $('status').textContent='Ready to copy.'
+ }catch(e){$('output').value='';$('status').textContent=e.message}
+ $('copy').disabled=!$('output').value
+}
+$('input').oninput=()=>{$('output').value='';$('status').textContent='';$('copy').disabled=true}
+$('go').onclick=()=>run(false)
+$('alt').onclick=()=>run(true)
+$('reset').onclick=()=>{$('input').value="Project\tLanguage\tStatus\nCrawlForge\tPython\tReady\nDocs\tHTML | CSS\tDraft";run(false)}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('output').value);$('status').textContent='Copied.'}catch{$('output').select();$('status').textContent='Copy the selected text.'}}
+$('reset').click()
+</script></body></html>
