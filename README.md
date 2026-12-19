@@ -12,6 +12,8 @@ I'm **GhostLORD**, an independent developer building Python tools for AI agents,
 
 [**AI Agent Connectors & Plugins**](https://github.com/GhostLORD-Void/ai-agent-connectors-plugins) exposes **11 tools for 10 services** through the Model Context Protocol (MCP). An agent can list GitHub repositories, search Notion or draft a plan for a new connector. Creating an issue or sending a message requires both an explicit opt-in and approval for that call.
 
+**[Try the free MCP config generator](https://ghostlord-void.github.io/GhostLORD-Void/assets/mcp/)** · Explore all 11 request examples without credentials.
+
 [Set up a connector](https://github.com/GhostLORD-Void/ai-agent-connectors-plugins/blob/main/docs/CONNECTORS.md) · [Read the permission checks](https://github.com/GhostLORD-Void/ai-agent-connectors-plugins/blob/main/src/connectors.py) · [Explore the mocked tests](https://github.com/GhostLORD-Void/ai-agent-connectors-plugins/tree/main/tests)
 
 ## More projects

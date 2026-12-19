@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free MCP Config Generator &amp; JSON-RPC Examples | GhostLORD</title>
+<meta name="description" content="Generate a local stdio setup for AI Agent Connectors and explore 11 MCP request examples for GitHub, Slack, Notion and seven more services. No keys required.">
+<link rel="canonical" href="https://ghostlord-void.github.io/GhostLORD-Void/assets/mcp/">
+<meta property="og:title" content="MCP Config Generator · GhostLORD Void">
+<meta property="og:image" content="https://ghostlord-void.github.io/GhostLORD-Void/assets/void/ghostlord-void.webp">
+<link rel="stylesheet" href="../../style.css?v=crystal1">
+<style>
+body{min-height:100vh}main{padding:clamp(35px,6vw,78px) 0}
+h1{font:700 clamp(2.1rem,5vw,4.5rem)/1.08 Arial;letter-spacing:-.055em;margin:15px 0}
+.intro{max-width:47rem}.panel{display:grid;grid-template-columns:1fr 1.15fr;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#101f30a8;margin:34px 0}
+section,aside{padding:clamp(18px,3vw,36px);min-width:0}aside{background:#010711ba}
+label,summary{display:block;font-weight:600;margin:17px 0 7px}summary{cursor:pointer;color:var(--mint)}
+input,select,textarea{font:1rem system-ui;background:#051222;color:white;border:1px solid #789baa75;width:100%;padding:12px;border-radius:9px}
+textarea{font:14px/1.55 monospace;min-height:280px;resize:vertical;border:none;background:transparent;color:#a0f9e6;padding:20px 0}
+button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
+.actions{margin:10px 0}.panel p,details{font-size:.92rem;margin-top:12px}
+details a,main>a{color:var(--mint);text-decoration:underline}#notice{color:#ffd396}
+@media(max-width:780px){.panel{grid-template-columns:1fr}.bar{flex-wrap:nowrap}.github{font-size:.8rem}.actions{justify-content:start}}
+</style></head>
+<body><header><div class="wrap bar"><a class="logo" href="../../">Ghost<span>LORD</span><small>VOID</small></a><a class="github" href="https://github.com/GhostLORD-Void/ai-agent-connectors-plugins">View source</a></div></header>
+<main class="wrap"><p class="label">AI Agent Connectors / Free tool</p>
+<h1>MCP config <span>generator</span></h1>
+<p class="intro">Set up a local Python server or explore 11 JSON-RPC examples across 10 services. Everything runs in your browser. No API keys needed here.</p>
+<div class="panel">
+<section><h3>Build your JSON</h3>
+<label for="mode">Output</label><select id="mode"><option value="config">MCP client config</option><option value="examples">Tool request examples</option></select>
+<div id="config">
+<label for="folder">Absolute path to your cloned repository</label><input id="folder" placeholder="/Users/me/ai-agent-connectors-plugins" autocomplete="off" spellcheck="false">
+<label for="python">Python command or executable path</label><input id="python" value="python" autocomplete="off" spellcheck="false">
+<p>For stdio clients using mcpServers. Configure credentials separately in your client. External writes stay disabled.</p>
+</div>
+<div id="examples" hidden><label for="tool">Choose a tool</label><select id="tool"></select><p id="notice"></p><p>These are sample requests after MCP initialization. This page never runs a tool or sends data to a service.</p></div>
+</section>
+<aside><p class="label" id="file">mcp.json</p><textarea readonly aria-label="Generated JSON" spellcheck="false" id="json"></textarea>
+<div class="actions"><button class="button primary" id="copy">Copy JSON</button><button class="button" id="download">Download</button></div><p role="status" id="status"></p></aside>
+</div>
+<h3>How to connect</h3>
+<details open><summary>1. Get the server</summary>Clone <a href="https://github.com/GhostLORD-Void/ai-agent-connectors-plugins">AI Agent Connectors</a> and locate its folder on your computer. The base server uses the Python standard library.</details>
+<details><summary>2. Add the client config</summary>Enter the folder containing src, then copy the generated server entry into your client's existing mcpServers object. Keep your other servers. If your client uses a different format, follow its instructions for stdio servers.</details>
+<details><summary>3. Verify the integration</summary>Follow the <a href="https://github.com/GhostLORD-Void/ai-agent-connectors-plugins/blob/main/docs/CONNECTORS.md">permissions guide</a> for the service you need. Restart the client and check its tool list before making a live call. Provider charges may apply.</details>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const tools={
+ github_list_repos:{per_page:10},github_create_issue:{owner:'example',repo:'demo',title:'Improve documentation'},
+ gitlab_list_projects:{per_page:10},slack_send_message:{channel:'C_EXAMPLE',text:'Hello'},
+ discord_send_webhook:{webhook_url:'https://example.invalid/webhook',content:'Hello'},
+ notion_search:{query:'Project notes'},jira_create_issue:{project_key:'DEMO',summary:'Review draft'},
+ linear_create_issue:{team_id:'example',title:'Review draft'},openai_chat:{prompt:'Summarize this sample'},
+ gemini_generate:{prompt:'Suggest a title'},tavily_search:{query:'Python documentation'}
+}
+for(const name in tools)el('tool').add(new Option(name,name))
+function render(){
+ const config=el('mode').value==='config'
+ el('config').hidden=!config
+ el('examples').hidden=config
+ let data,msg=''
+ if(config){
+  const folder=el('folder').value.trim().replace(/[\\/]+$/,'')
+  const command=el('python').value.trim()
+  if(!/^(?:[A-Za-z]:[\\/]|\/)/.test(folder)||!command)msg='Enter an absolute folder path and a Python command to generate your config.'
+  else data={mcpServers:{'ai-agent-connectors-plugins':{command,args:[folder+'/src/mcp_server.py'],env:{ALLOW_EXTERNAL_WRITES:'false'}}}}
+ }else{
+  const name=el('tool').value
+  data={jsonrpc:'2.0',id:1,method:'tools/call',params:{name,arguments:tools[name]}}
+  el('notice').textContent=/create_|send_/.test(name)?'Write action. Approval is intentionally omitted, so the server will block this example.':'Live use sends a request to the service. Use sample data for testing.'
+ }
+ el('file').textContent=config?'mcp.json':el('tool').value+'.json'
+ el('json').value=data?JSON.stringify(data,null,2):''
+ el('json').placeholder=msg
+ el('status').textContent=msg
+ el('download').disabled=el('copy').disabled=!data
+}
+for(const id of ['mode','tool','folder','python'])el(id).oninput=render
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('json').value);el('status').textContent='JSON copied.'}catch{el('json').select();el('status').textContent='Use your device’s Copy command on the selected JSON.'}}
+el('download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([el('json').value],{type:'application/json'}));a.download=el('file').textContent;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+render()
+</script></body></html>
