@@ -1,8 +1,7 @@
-name: Deploy GhostLORD Void portfolio
+name: Deploy GhostLORD Void portfolio (manual fallback)
 
 on:
-  push:
-    branches: [main]
+  # deploy-pages.yml handles automatic deployment on push.
   workflow_dispatch:
 
 permissions:

@@ -4,8 +4,8 @@
 
 - **Brand:** GhostLORD Void
 - **GitHub handle:** GhostLORD-Void
-- **Signature mark:** ⟁
-- **Primary tagline:** CREATE. CONQUER.
+- **Signature mark:** Crystal crown
+- **Focus:** Python, AI agents, automation and defensive security
 - **Descriptor:** Independent Developer · Open Source · AI · Cybersecurity · Next-Gen Technology
 
 ## Positioning
@@ -23,41 +23,26 @@ The brand represents work in progress as well as released projects. Project desc
 
 ## Visual identity
 
-| Token | Value | Usage |
-|---|---|---|
-| Obsidian | `#050505` | Primary background |
-| Void | `#0A0A0A` | Secondary surfaces |
-| Violet | `#9D4EDD` | Signature accent |
-| Deep violet | `#7B2CBF` | Secondary accent |
-| White | `#FFFFFF` | Primary text |
-| Muted | `#A1A1AA` | Supporting text |
-| Border | `rgba(255,255,255,0.08)` | Dividers and outlines |
+The Crystal Void portrait pairs a floating crown with a glass hood and mint eyes. Use the square portrait for circular avatars and the wide wordmark for headers. Keep the face, crown and lettering clear at small sizes.
 
-Use restrained violet accents. Avoid excessive neon, generic gradients, and unnecessary glass effects. Prefer strong typography, precise spacing, angular geometry, and clear information hierarchy.
+| Token | Value | Usage |
+| --- | --- | --- |
+| Void | `#030712` | Background |
+| Mint | `#61F2CE` | Links and primary actions |
+| Ice | `#6BD8FF` | Secondary accent |
+| White | `#F3FAFF` | Primary text |
+| Mist | `#B2C4D5` | Supporting text |
 
 ## Voice
 
 Confident, technical, direct, and evidence-led. Be ambitious without making unverifiable claims. Never describe a project as production-ready, secure, or widely adopted unless evidence supports it.
 
-## Signature system
-
-Primary lockup:
-
-```text
-⟁ GHOSTLORD VOID
-CREATE. CONQUER.
-OPEN SOURCE · AI · CYBERSECURITY · NEXT-GEN TECHNOLOGY
-```
-
-Use the signature consistently in profile documentation, project READMEs, social banners, and release graphics. Keep the mark and wordmark readable at small sizes.
-
 ## Assets
 
-- `assets/ghostlord-void-mark.svg` — compact signature mark.
-- `assets/ghostlord-void-banner.svg` — original banner.
-- `assets/ghostlord-void-banner-v2.svg` — alternate GitHub banner.
-- `assets/ghostlord-avatar.svg` — avatar artwork.
-- `assets/ghostlord-void-banner.png` — profile README banner.
+- [Profile banner](assets/void/ghostlord-void.webp)
+- [Account portrait](assets/void/ghostlord.jpg)
+- [Palette and theme notes](THEMES.md)
+- [Original violet banner](assets/ghostlord-void-banner.png)
 
 ## Repository standards
 

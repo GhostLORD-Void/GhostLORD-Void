@@ -1,20 +1,19 @@
-# GhostLORD-Void — Social Copy
+# GhostLORD Void
 
-## Short bio
-AI Developer | Cybersecurity Research | Python | AI Agents | Open Source
+## GitHub bio
 
-## One-line description
-Building practical AI tools and security-conscious automation with Python.
+I build Python tools for AI agents, MCP integrations, automation and defensive security. I also experiment with Android and Termux.
 
-## Tagline
-BUILD INTELLIGENT. SECURE BY DESIGN.
+## Portfolio
 
-## Launch post
-Introducing GhostLORD-Void — a space for practical AI development, defensive cybersecurity research, Python tooling, and open-source experiments.
+https://ghostlord-void.github.io/GhostLORD-Void/
 
-The focus: build useful systems, document the work, and keep security in the design from day one.
+## Short introduction
 
-AI • CYBERSECURITY • AUTOMATION
+I'm GhostLORD, an independent developer. I build tools that let AI agents work with APIs, turn web pages into searchable local data and help developers inspect files offline.
 
-## Project description
-Independent developer building AI agents, developer tools, and defensive security projects. Focused on responsible research, clear documentation, and maintainable open source.
+## Public links
+
+- [GitHub](https://github.com/GhostLORD-Void)
+- [Projects](https://ghostlord-void.github.io/GhostLORD-Void/#projects)
+- [Connector guide](https://github.com/GhostLORD-Void/ai-agent-connectors-plugins/blob/main/docs/CONNECTORS.md)
